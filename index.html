@@ -487,6 +487,29 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
   flex-wrap:wrap;justify-content:space-between;align-items:center;font-size:.72rem;color:rgba(250,244,234,.45);
 }
 
+/* ---------- viator instant booking ---------- */
+.viator-sec{background:var(--paper-2)}
+.v-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:34px}
+.v-card{
+  background:#fff;border:1px solid rgba(34,26,18,.08);border-radius:18px;padding:22px 20px 20px;
+  display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 18px rgba(34,26,18,.06);
+  transition:transform .25s,box-shadow .25s;
+}
+.v-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(34,26,18,.12)}
+.v-ico{width:52px;height:52px;border-radius:14px;background:var(--paper);display:grid;place-items:center;font-size:1.5rem}
+.v-card h3{font-size:1.02rem;line-height:1.35;margin:0}
+.v-desc{color:var(--ink-soft);font-size:.86rem;line-height:1.55;margin:0;flex:1}
+.v-meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;color:var(--ink-soft)}
+.v-meta b{color:var(--terra);font-weight:700}
+.v-badges{display:flex;flex-wrap:wrap;gap:6px}
+.v-badges span{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;background:rgba(37,211,102,.12);color:#1B7A43;padding:4px 9px;border-radius:99px;font-weight:600}
+.v-btn{margin-top:auto;justify-content:center;text-align:center}
+.v-trust{display:flex;flex-wrap:wrap;gap:8px 10px;justify-content:center;margin-top:26px}
+.v-trust span{font-size:.72rem;font-weight:600;color:var(--ink-soft);background:#fff;border:1px solid rgba(34,26,18,.1);padding:7px 13px;border-radius:99px}
+.v-quote{max-width:760px;margin:34px auto 0;background:#fff;border-radius:18px;border:1px solid rgba(34,26,18,.08);padding:24px 26px;box-shadow:0 6px 18px rgba(34,26,18,.06)}
+.v-quote blockquote{margin:0;font-size:.95rem;line-height:1.65;color:var(--ink)}
+.v-quote figcaption{margin-top:10px;font-size:.78rem;color:var(--ink-soft);font-weight:600}
+
 /* ---------- floating whatsapp ---------- */
 .fab-wrap{position:fixed;right:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:10px}
 .fab{
@@ -666,11 +689,12 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
   <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
   <a class="dlink" href="#experiences">Experiences <small>01</small></a>
   <a class="dlink" href="#excursions">Day Trips <small>02</small></a>
-  <a class="dlink" href="#about">About Mego <small>03</small></a>
-  <a class="dlink" href="#reviews">Reviews <small>04</small></a>
-  <a class="dlink" href="#gallery">Gallery <small>05</small></a>
-  <a class="dlink" href="#plan">Plan Your Trip <small>06</small></a>
-  <a class="dlink" href="#contact">Contact <small>07</small></a>
+  <a class="dlink" href="#viator">Instant Booking <small>03</small></a>
+  <a class="dlink" href="#about">About Mego <small>04</small></a>
+  <a class="dlink" href="#reviews">Reviews <small>05</small></a>
+  <a class="dlink" href="#gallery">Gallery <small>06</small></a>
+  <a class="dlink" href="#plan">Plan Your Trip <small>07</small></a>
+  <a class="dlink" href="#contact">Contact <small>08</small></a>
   <div class="drawer-cta">
     <a href="#" class="btn btn-wa js-wa" data-msg="Hello Mego! I found your website and I'd like to plan a trip to Morocco.">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.41 1.3-1.94 1.35-.52.05-1.01.24-3.42-.71-2.9-1.14-4.75-4.13-4.9-4.32-.14-.19-1.16-1.55-1.16-2.95 0-1.41.73-2.1 1-2.38.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.8 1.95.87 2.09.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.09 1.65.78 1.94.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
@@ -885,6 +909,53 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
   </div>
 </section>
 
+<!-- ================= INSTANT BOOKING (VIATOR / TRIPADVISOR) ================= -->
+<section class="sec viator-sec" id="viator">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Instant Booking</p>
+      <h2 style="margin-top:14px">Book Instantly on Viator &amp; Tripadvisor</h2>
+      <p class="section-sub">Mego's signature experiences are also listed on Tripadvisor and Viator — the world's largest tour marketplaces. Pay securely online, get instant confirmation and cancel for free up to 24 hours in advance. Prefer a tailor-made trip? Just message Mego on WhatsApp.</p>
+    </div>
+    <div class="v-grid">
+      <article class="v-card reveal">
+        <div class="v-ico" aria-hidden="true">🚙</div>
+        <h3>Agafay Desert Quad &amp; Camel Adventure with Dinner Show</h3>
+        <p class="v-desc">Race across the lunar landscapes of the Agafay desert by quad, ride a camel as the sun sets, then enjoy dinner and a live show under the stars.</p>
+        <div class="v-meta"><span>⏱ <b>6+ hours</b></span><span>from <b>$55</b> / adult</span></div>
+        <div class="v-badges"><span>Instant confirmation</span><span>Free cancellation</span></div>
+        <a class="btn btn-primary v-btn" href="https://www.tripadvisor.com/Attraction_Review-g293734-d34157320-Reviews-Hidden_Morocco_Experiences-Marrakech_Marrakech_Safi.html" target="_blank" rel="noopener">Book on Viator ↗</a>
+      </article>
+      <article class="v-card reveal">
+        <div class="v-ico" aria-hidden="true">⛰️</div>
+        <h3>Private Full Day Tour to the Ourika Valley &amp; Atlas Mountains</h3>
+        <p class="v-desc">A private escape into the High Atlas: Berber villages, riverside lunch spots and panoramic views — entirely at your own pace.</p>
+        <div class="v-meta"><span>⏱ <b>6+ hours</b></span><span>from <b>$40</b> / adult</span><span><b>Private</b> tour</span></div>
+        <div class="v-badges"><span>Instant confirmation</span><span>Free cancellation</span></div>
+        <a class="btn btn-primary v-btn" href="https://www.tripadvisor.com/Attraction_Review-g293734-d34157320-Reviews-Hidden_Morocco_Experiences-Marrakech_Marrakech_Safi.html" target="_blank" rel="noopener">Book on Viator ↗</a>
+      </article>
+      <article class="v-card reveal">
+        <div class="v-ico" aria-hidden="true">🐪</div>
+        <h3>3-Day Merzouga Desert Tour with Camel Trek</h3>
+        <p class="v-desc">Three days from Marrakech across the High Atlas and the kasbah route to Erg Chebbi — camel trek at sunset and a night under Sahara stars.</p>
+        <div class="v-meta"><span>⏱ <b>3 days</b></span><span>from <b>$490</b> / adult</span></div>
+        <div class="v-badges"><span>Instant confirmation</span><span>Free cancellation</span></div>
+        <a class="btn btn-primary v-btn" href="https://www.tripadvisor.com/Attraction_Review-g293734-d34157320-Reviews-Hidden_Morocco_Experiences-Marrakech_Marrakech_Safi.html" target="_blank" rel="noopener">Book on Viator ↗</a>
+      </article>
+    </div>
+    <div class="v-trust reveal">
+      <span>★ 5.0 rating on Tripadvisor</span>
+      <span>Meets Tripadvisor's Animal Welfare Policy</span>
+      <span>Secure online payment</span>
+      <span>Official Viator operator</span>
+    </div>
+    <figure class="v-quote reveal">
+      <blockquote>"An unforgettable 3 days / 2 nights Sahara luxury tour — everything was perfectly organised. Mego was professional, friendly and extremely attentive to every detail. We felt safe, relaxed and well taken care of throughout the trip. Highly recommended."</blockquote>
+      <figcaption>— Verified Tripadvisor review · January 2026 · Hidden Morocco Experiences</figcaption>
+    </figure>
+  </div>
+</section>
+
 <!-- ================= ABOUT ================= -->
 <section class="sec" id="about">
   <div class="wrap about-grid">
@@ -931,6 +1002,13 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
     </div>
     <div class="rev-rail-wrap reveal">
       <div class="rev-rail" id="revRail">
+        <article class="rev-card">
+          <div class="rev-top"><span class="avatar">I</span><div class="rev-who"><b>Tripadvisor guest</b><span>January 2026</span></div></div>
+          <div class="rev-stars">★★★★★</div>
+          <h4>An unforgettable Sahara luxury tour</h4>
+          <p>A very special thanks to Mego, our tour leader, who made this experience truly exceptional — professional, friendly and extremely attentive to every detail. We felt safe, relaxed and well taken care of throughout the trip.</p>
+          <span class="rev-src">Tripadvisor</span>
+        </article>
         <article class="rev-card">
           <div class="rev-top"><span class="avatar">S</span><div class="rev-who"><b>Sarah L.</b><span>Germany · March</span></div></div>
           <div class="rev-stars">★★★★★</div>
