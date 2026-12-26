@@ -340,47 +340,33 @@ body.drawer-open .fab-wrap,body.drawer-open .burger{opacity:0;pointer-events:non
 .stat b{font-family:var(--serif);font-size:clamp(1.5rem,3.5vw,1.9rem);color:var(--terra);display:block;line-height:1.1}
 .stat span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 
-/* ---------- reviews ---------- */
-.reviews{background:var(--ink);color:var(--paper)}
-.reviews .eyebrow{color:#F3D9A0}
-.reviews .section-sub{color:rgba(250,244,234,.6)}
-.rev-summary{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:20px}
-.rev-summary .big{font-family:var(--serif);font-size:1.4rem;letter-spacing:.14em;color:#F3D9A0}
-.rev-summary .stars{color:#F3C24B;font-size:1.15rem;letter-spacing:4px}
-.rev-summary small{font-size:.8rem;color:rgba(250,244,234,.65)}
-.rev-summary small b{color:#fff}
-.rev-rail-wrap{position:relative;margin-top:38px}
-.rev-rail{
-  display:grid;grid-auto-flow:column;grid-auto-columns:min(88%,360px);gap:18px;
-  overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 26px;
-  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+/* ---------- faq ---------- */
+.faq{background:var(--ink);color:var(--paper)}
+.faq .eyebrow{color:#F3D9A0}
+.faq .section-sub{color:rgba(250,244,234,.6)}
+.faq-wrap{max-width:860px}
+.faq-list{margin-top:38px;display:grid;gap:12px}
+.faq-item{
+  background:rgba(250,244,234,.06);border:1px solid rgba(250,244,234,.14);
+  border-radius:14px;overflow:hidden;transition:border-color .25s;
 }
-.rev-rail::-webkit-scrollbar{display:none}
-@media(min-width:1100px){.rev-rail{grid-auto-columns:360px}}
-.rev-card{
-  background:rgba(250,244,234,.06);border:1px solid rgba(250,244,234,.14);border-radius:var(--radius);
-  padding:24px 22px;scroll-snap-align:center;display:flex;flex-direction:column;
-  backdrop-filter:blur(4px);
+.faq-item[open]{border-color:rgba(243,217,160,.45)}
+.faq-item summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;
+  padding:18px 20px;font-family:var(--serif);font-size:1.02rem;color:#fff;font-weight:600;
 }
-.rev-top{display:flex;align-items:center;gap:12px}
-.avatar{
-  width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;
-  font-family:var(--serif);font-size:1.1rem;font-weight:700;color:#221A12;
-  background:linear-gradient(135deg,#F3D9A0,#C99A3C);
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:#F3D9A0}
+.faq-item summary::after{
+  content:"+";margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;
+  display:grid;place-items:center;font-weight:600;font-size:1.15rem;line-height:1;
+  color:#221A12;background:linear-gradient(135deg,#F3D9A0,#C99A3C);transition:transform .3s;
 }
-.rev-who b{display:block;font-size:.92rem;color:#fff}
-.rev-who span{font-size:.72rem;color:rgba(250,244,234,.6);letter-spacing:.4px}
-.rev-stars{color:#F3C24B;letter-spacing:3px;font-size:.8rem;margin:14px 0 10px}
-.rev-card h4{font-family:var(--serif);font-size:1.06rem;color:#F3D9A0;font-weight:600;margin-bottom:8px}
-.rev-card p{font-size:.85rem;color:rgba(250,244,234,.78);flex:1}
-.rev-src{margin-top:14px;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,244,234,.45);display:flex;align-items:center;gap:7px}
-.rev-src::before{content:"";width:14px;height:1px;background:var(--gold)}
-.rail-nav{display:flex;gap:10px;justify-content:center;margin-top:6px}
-.rail-btn{
-  width:44px;height:44px;border-radius:50%;border:1px solid rgba(250,244,234,.3);color:var(--paper);
-  display:grid;place-items:center;transition:background .25s;font-size:1.05rem;
-}
-.rail-btn:hover{background:rgba(250,244,234,.12)}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-body{padding:2px 20px 20px;color:rgba(250,244,234,.78);font-size:.92rem;line-height:1.75}
+.faq-body b{color:#F3D9A0}
+.faq-cta{margin-top:38px;text-align:center;display:grid;gap:14px;justify-items:center}
+.faq-cta p{color:rgba(250,244,234,.65);font-size:.9rem}
 
 /* ---------- gallery ---------- */
 .gal-grid{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
@@ -684,7 +670,7 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
       <a href="#experiences">Experiences</a>
       <a href="#excursions">Day Trips</a>
       <a href="#about">About Mego</a>
-      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
       <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -705,7 +691,7 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
   <a class="dlink" href="#excursions">Day Trips <small>02</small></a>
   <a class="dlink" href="#viator">Instant Booking <small>03</small></a>
   <a class="dlink" href="#about">About Mego <small>04</small></a>
-  <a class="dlink" href="#reviews">Reviews <small>05</small></a>
+  <a class="dlink" href="#faq">FAQ <small>05</small></a>
   <a class="dlink" href="#gallery">Gallery <small>06</small></a>
   <a class="dlink" href="#plan">Plan Your Trip <small>07</small></a>
   <a class="dlink" href="#contact">Contact <small>08</small></a>
@@ -1009,73 +995,58 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
 </section>
 
 <!-- ================= REVIEWS ================= -->
-<section class="sec reviews" id="reviews">
-  <div class="wrap">
-    <div class="sec-head center reveal" style="margin-bottom:0">
-      <p class="eyebrow">Guest Reviews</p>
-      <h2 style="margin-top:14px;color:#fff">Loved by Travellers</h2>
-      <div class="rev-summary">
-        <span class="big">EXCELLENT</span>
-        <span class="stars" aria-label="5 stars">★★★★★</span>
-        <small>Based on <b>60+ guest reviews</b></small>
-      </div>
+<!-- ================= FAQ ================= -->
+<section class="sec faq" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Good to Know</p>
+      <h2 style="margin-top:14px;color:#fff">Frequently Asked Questions</h2>
+      <p class="section-sub">Straight answers to what travellers ask most before booking with Mego.</p>
     </div>
-    <div class="rev-rail-wrap reveal">
-      <div class="rev-rail" id="revRail">
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">I</span><div class="rev-who"><b>Tripadvisor guest</b><span>January 2026</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>An unforgettable Sahara luxury tour</h4>
-          <p>A very special thanks to Mego, our tour leader, who made this experience truly exceptional — professional, friendly and extremely attentive to every detail. We felt safe, relaxed and well taken care of throughout the trip.</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">S</span><div class="rev-who"><b>Sarah L.</b><span>Germany · March</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>An amazing experience in Marrakech!</h4>
-          <p>Mego organised everything perfectly — from the airport pick-up to the desert camp. Every detail was taken care of and we always felt looked after, like family. The riad is a hidden gem and the Sahara night under the stars is something we will never forget.</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">J</span><div class="rev-who"><b>Jesús A.</b><span>Spain · February</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>A true ambassador of Moroccan hospitality</h4>
-          <p>From the moment we arrived, Mego treated us like family — kind, attentive and genuinely caring. His recommendations made our trip special: the quad ride in the Palmeraie, the tea with a view, the best food stalls in the square. We will come back!</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">G</span><div class="rev-who"><b>Gabriela N.</b><span>Mexico · January</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>Highly recommended</h4>
-          <p>The whole tour was amazing. My favourite part was riding the quad through the desert. All the guides and drivers were friendly, dinner was delicious and we met wonderful people. Booking everything through Mego helped a lot.</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">B</span><div class="rev-who"><b>Birgit B.</b><span>Austria · November</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>Feel free and have fun!!</h4>
-          <p>Der Ausflug war wunderschön — Kamelreiten war herrlich und die Show und das Essen wunderbar. Mego und sein Team haben uns mit Köstlichkeiten verwöhnt und mit ihrer Freundlichkeit sehr berührt. Wunderschöne Momente!</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">S</span><div class="rev-who"><b>Steph Y.</b><span>France · October</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>Journée à Essaouira inoubliable</h4>
-          <p>Très belle journée, toujours bien organisée. Ce n'est pas la première fois que je fais appel à Mego, jamais déçue ! La balade en chameau était top, le guide adorable avec les enfants. Je recommande vivement.</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-        <article class="rev-card">
-          <div class="rev-top"><span class="avatar">E</span><div class="rev-who"><b>Elena P.</b><span>Italy · September</span></div></div>
-          <div class="rev-stars">★★★★★</div>
-          <h4>Full immersion nella cultura marocchina</h4>
-          <p>Organizzazione impeccabile! Dal trasporto al cibo, tutto è stato semplicemente perfetto. La musica, lo spettacolo e la notte nel deserto — un'esperienza meravigliosa che consiglio a tutti!</p>
-          <span class="rev-src">Tripadvisor</span>
-        </article>
-      </div>
-      <div class="rail-nav">
-        <button class="rail-btn" id="revPrev" aria-label="Previous reviews">←</button>
-        <button class="rail-btn" id="revNext" aria-label="Next reviews">→</button>
-      </div>
+    <div class="faq-list reveal">
+      <details class="faq-item">
+        <summary>How do I book a trip with Mego?</summary>
+        <div class="faq-body"><p>The simplest way is <b>WhatsApp</b> — you talk directly with Mego, share your dates and group size, and he replies personally with a plan and a price. The form in the “Plan Your Trip” section sends your request to the same WhatsApp chat, and a few of the most popular tours are also on Viator/Tripadvisor, where you can book instantly with a card.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do tours only start in Marrakech?</summary>
+        <div class="faq-body"><p>Day excursions depart from Marrakech, and the multi-day Sahara journeys run from <b>Marrakech or Fes</b> — including the famous Fes to Merzouga route. Anything else in Morocco can be tailored: tell Mego where you will be, and he will build the route around you.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I get a fully tailor-made itinerary?</summary>
+        <div class="faq-body"><p>Yes — that is exactly how Mego works. Share your dates, your interests and your travel style in the “Plan Your Trip” form, and he will reply on WhatsApp with a tailor-made itinerary: the route, the riads, the experiences and the pace you want.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Are the trips private or shared groups?</summary>
+        <div class="faq-body"><p>Mego specialises in <b>private and small-group journeys</b>, with hand-picked guides and drivers. Tell him your group size and travel style, and he will recommend the format that fits each experience best — from a couples’ desert camp evening to a family day in the Atlas.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Who is Mego, exactly?</summary>
+        <div class="faq-body"><p>Mego is a Marrakech local and the manager of a beautiful riad hidden in the heart of the Medina. He has welcomed 500+ guests and organised 300+ trips — from single day excursions to full desert expeditions — and he offers personal support 7 days a week.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can Mego arrange my riad stay and airport pick-up?</summary>
+        <div class="faq-body"><p>Yes. Mego manages a riad in the Medina himself and can build a complete journey around it — <b>airport pick-up, riad stay, tours and activities, all handled by one person</b> you already know. That is what “travel with a friend” means here.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Are the trips suitable for children and families?</summary>
+        <div class="faq-body"><p>Families are very welcome. Mention your children’s ages — and any food preferences or special occasions — when you contact Mego, and he will adapt the pace, the transport and the experiences to your group.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How much do the trips cost?</summary>
+        <div class="faq-body"><p>Every itinerary is priced individually, depending on your dates, group size and the experiences you choose — that is how Mego keeps it fair. Send your plan on WhatsApp and you receive a clear personal quote with no surprises. The Viator tours show their fixed price directly on the booking page.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>When should I book?</summary>
+        <div class="faq-body"><p>As early as you can — desert trips and Agafay camp evenings book out first in high season. That said, last-minute requests are often possible: message Mego and he will tell you straight away what is still available for your dates.</p></div>
+      </details>
+    </div>
+    <div class="faq-cta reveal">
+      <p>Still have a question? Mego answers personally, 7 days a week.</p>
+      <a href="#" class="btn btn-wa js-wa" data-msg="Hello Mego! I have a question about your trips.">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.51.87 3.21 1.32 4.95 1.32 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.83 14.12c-.25.7-1.45 1.34-2.02 1.42-.52.08-1.17.11-1.89-.12-.44-.14-1-.32-1.71-.62-3.02-1.3-4.99-4.34-5.14-4.54-.15-.2-1.23-1.63-1.23-3.11 0-1.48.78-2.21 1.05-2.51.27-.3.6-.38.8-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.18-.31.4-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+        Chat with Mego on WhatsApp
+      </a>
     </div>
   </div>
 </section>
@@ -1238,7 +1209,7 @@ footer{background:#171009;color:rgba(250,244,234,.72);font-size:.85rem}
         <li><a href="#experiences">Experiences</a></li>
         <li><a href="#excursions">Day Trips</a></li>
         <li><a href="#about">About Mego</a></li>
-        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a href="#plan">Plan Your Trip</a></li>
       </ul>
     </div>
@@ -1914,11 +1885,6 @@ const io = new IntersectionObserver(entries => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-/* ---- reviews rail prev / next ---- */
-const rail = document.getElementById('revRail');
-const railStep = () => Math.min(rail.clientWidth * 0.9, 380);
-document.getElementById('revPrev').addEventListener('click', () => rail.scrollBy({ left: -railStep(), behavior: 'smooth' }));
-document.getElementById('revNext').addEventListener('click', () => rail.scrollBy({ left: railStep(), behavior: 'smooth' }));
 
 /* ---- gallery lightbox (delegated — works with sliders & dynamic content) ---- */
 const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
