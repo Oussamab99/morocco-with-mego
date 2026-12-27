@@ -558,8 +558,8 @@ footer{background:#14100b;color:rgba(250,245,236,.72);font-size:.85rem}
 .tv-hero .pslider{height:min(52vh,440px)}
 .tv-hero .ps-track{height:100%;aspect-ratio:auto}
 .tv-hero>img{width:100%;height:min(52vh,440px);object-fit:cover;display:block}
-.tv-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.25) 0%,rgba(20,12,6,.78) 100%)}
-.tv-hero-inner{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 20px 24px}
+.tv-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.25) 0%,rgba(20,12,6,.78) 100%);pointer-events:none}
+.tv-hero-inner{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 20px 24px;pointer-events:none}
 @media(min-width:760px){.tv-hero-inner{padding:28px 32px 30px}}
 .tv-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tv-chips .chip{position:static}
